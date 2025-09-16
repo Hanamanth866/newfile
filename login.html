@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h2>Login</h2>
+        <!-- Add a server-generated CSRF token in the hidden field -->
+        <form action="login.php" method="POST" autocomplete="on">
+            <input type="hidden" name="csrf_token" value="{{csrf_token}}">
+            <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+            </div>
+            <div>
+                <label for="password">Password</label>
+                <div style="display:flex;align-items:center;gap:.5rem;">
+                    <input id="password" name="password" type="password" required autocomplete="current-password" placeholder="••••••••">
+                    <button type="button" id="togglePassword" aria-label="Show password">Show</button>
+                </div>
+            </div>
+            <div>
+                <label>
+                    <input type="checkbox" name="remember" value="1">
+                    Remember me
+                </label>
+            </div>
+            <div>
+                <button type="submit">Login</button>
+            </div>
+            <p>
+                <a href="register.html">Register</a> · <a href="forgot-password.html">Forgot password?</a>
+            </p>
+        </form>
+    </main>
+
+    <script>
+        // Toggle password visibility
+        const pw = document.getElementById('password');
+        const btn = document.getElementById('togglePassword');
+        btn.addEventListener('click', () => {
+            const isHidden = pw.type === 'password';
+            pw.type = isHidden ? 'text' : 'password';
+            btn.textContent = isHidden ? 'Hide' : 'Show';
+        });
+    </script>
+</body>
+</html>

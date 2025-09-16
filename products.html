@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bakery Products</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin: 10px 0;
+      font-size: 18px;
+      color: #333;
+    }
+    .card p {
+      color: #555;
+    }
+    .card button {
+      margin-top: 10px;
+      background: #ff6600;
+      color: white;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .card button:hover {
+      background: #e65c00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Our Bakery Products</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="products">
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSm3vigij3IAeJKMAFuP2OKiYeVQYsI_w8xM8ggYeJr_9oN4niiH8ohU-FcorZOWrm7aylAuiQ76alL8DamY4fYIu6tC7R-8j85LrYPn_s" alt="Chocolate Cake">
+        <h3>Chocolate Cake</h3>
+        <p>₹450</p>
+     <button onclick="addToCart('Chocolate Cake', 450)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://beigemarvelbakery.com/wp-content/uploads/2024/10/76626392.webp" alt="Fresh Bread">
+        <h3>Fresh Bread</h3>
+        <p>₹80</p>
+        <button onclick="addToCart('Fresh Bread',80)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://www.schokolade.in/wp-content/uploads/2024/06/four-cupcake-box.jpg" alt="Cupcake">
+        <h3>Cupcake (Pack of 4)</h3>
+        <p>₹200</p>
+        <button onclick="addToCart('Cupcake',200)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://punjabbakers.com/wp-content/uploads/2024/05/PUNJABS-CAKE-n-BAKE-TOFFEE-CARMEL-PASTRY-1.jpg" alt="Pastry">
+        <h3>Strawberry Pastry</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Strawberry Pastry',120)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://cravinghomecooked.com/wp-content/uploads/2024/04/butter-cookies-1-23.jpg" alt="Cookies">
+        <h3>Butter Cookies (250g)</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Butter Cookies',150)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.squarespace-cdn.com/content/v1/5bc319cfa09a7e06a471700a/26a7e1fb-02fc-4ae3-93ad-91b693415274/No-Knead+Yeast-Raised+Glazed+Donuts.jpg" alt="Donut">
+        <h3>Glazed Donut</h3>
+        <p>₹90</p>
+        <button onclick="addToCart('Glazed Donut',90)">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
